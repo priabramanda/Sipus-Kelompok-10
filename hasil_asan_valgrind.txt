@@ -1,7 +1,0 @@
-$ ./uji_asan
-40 lulus, 0 gagal
-(AddressSanitizer: tidak ada error, tidak ada leak)
-
-$ ./sipus_asan < skrip_sesi_input.txt  (sesi mencakup seluruh menu)
-exit code: 0
-(AddressSanitizer: tidak ada error, tidak ada leak)
