@@ -186,6 +186,13 @@ static void menuDaftarBuku(DaftarBuku& b) {
 static void menuPinjam(DaftarTransaksi& t, DaftarBuku& b, DaftarAnggota& a) {
     kepalaMenu("Pinjam Buku", warnai('d', "Maksimal " + to_string(MAKS_PINJAM) + " buku per anggota, lama " +
                                               to_string(LAMA_PINJAM) + " hari"));
+    if (a.n == 0) { pesan(GAYA_PERINGATAN, "Belum ada anggota. Tambahkan anggota dulu di menu Kelola Anggota."); return; }
+    if (b.n == 0) { pesan(GAYA_PERINGATAN, "Belum ada buku. Tambahkan buku dulu di menu Kelola Buku."); return; }
+    tampilAnggota(a);
+    cout << "\n";
+    tampilBuku(b);
+    pesan(GAYA_INFO, "Pilih anggota dengan kuota belum penuh dan buku dengan stok lebih dari 0.");
+    cout << "\n";
     string id = bacaIdAnggota("ID anggota");
     string kode = bacaKodeBuku("Kode buku");
     Tanggal tgl = bacaTanggal("Tanggal pinjam");
