@@ -1,0 +1,157 @@
+abc
+1
+1
+BK-001
+Algoritma dan Pemrograman
+Budi
+1
+2023
+3
+1
+BK-002
+Struktur Data
+Wati
+1
+2024
+2
+1
+BK-003
+Basis Data Lanjut
+Sari
+2
+2022
+1
+1
+BK-004
+Jaringan Komputer
+Andi
+3
+2021
+2
+1
+BK-005
+Kalkulus
+Dewi
+4
+2020
+4
+1
+BK-006
+Pengantar Ilmu Umum
+Rina
+5
+2019
+1
+1
+bk-001
+1
+BK1
+BK-001
+2
+BK-006
+Pengantar Ilmu Pengetahuan
+Rina S
+5
+2019
+2
+4
+0
+2
+1
+AG-001
+Ani Lestari
+Informatika
+1
+AG-002
+Beni Saputra
+Sistem Informasi
+1
+AG-003
+Cici
+Informatika
+2
+AG-003
+Cici Paramita
+Teknik Informatika
+3
+0
+3
+1
+3
+2
+3
+3
+3
+4
+4
+AG-001
+BK-001
+3 11 2026
+4
+AG-001
+BK-002
+3/11/2026
+4
+AG-001
+BK-003
+5 11 2026
+4
+AG-001
+BK-004
+5 11 2026
+4
+AG-002
+BK-003
+31 2 2026
+6 11 2026
+4
+AG-009
+BK-001
+6 11 2026
+4
+AG-002
+BK-099
+6 11 2026
+4
+AG-002
+BK-004
+6 11 2026
+1
+3
+BK-004
+3
+BK-005
+0
+5
+1
+10 11 2026
+5
+2
+13 11 2026
+5
+2
+14 11 2026
+6
+1
+DATA
+6
+1
+zzz
+6
+2
+BK-004
+6
+2
+BK-777
+7
+2026
+7
+2025
+9
+AG-001
+9
+AG-007
+9
+
+8
+0

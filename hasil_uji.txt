@@ -1,0 +1,41 @@
+[LULUS] F1 array buku membesar
+[LULUS] F1 kode ganda ditolak
+[LULUS] F1 format kode salah ditolak
+[LULUS] F1 kategori di luar rentang ditolak
+[LULUS] F1 ubah data buku
+[LULUS] F1 hapus buku
+[LULUS] F1 hapus kode tidak ada gagal
+[LULUS] F5 binary search rekursif menemukan BK-003
+[LULUS] F5 kode tidak ada -> -1
+[LULUS] F5 cariKode mengembalikan nullptr
+[LULUS] F5 cari judul tidak peka huruf besar/kecil
+[LULUS] F6 merge sort judul menaik
+[LULUS] F6 urut jumlah dipinjam menurun (record utuh tertukar)
+[LULUS] F1 memori dibebaskan
+[LULUS] F2 ID anggota ganda ditolak
+[LULUS] F2 array anggota membesar
+[LULUS] F2 ubah anggota
+[LULUS] F3 pinjam sukses: stok, jumlah pinjam, transaksi berubah
+[LULUS] F3 anggota tidak ada ditolak
+[LULUS] F3 buku tidak ada ditolak
+[LULUS] F3 batas: buku ke-4 ditolak
+[LULUS] F3 batas: stok 0 ditolak
+[LULUS] F3 tanggal tidak valid ditolak
+[LULUS] F1 buku yang masih dipinjam tidak boleh dihapus
+[LULUS] F4 kembali tepat waktu (hari ke-7) tanpa denda
+[LULUS] F4 kembali terlambat 3 hari -> denda Rp3.000
+[LULUS] F4 transaksi sudah selesai ditolak
+[LULUS] F4 nomor transaksi tidak ada ditolak
+[LULUS] F4 pengembalian memulihkan stok dan jumlah pinjam
+[LULUS] F4 selisih hari lintas bulan/tahun dan tahun kabisat
+[LULUS] F8 total denda rekursif
+[LULUS] F8 total denda untuk array kosong = 0
+[LULUS] F8 riwayat transaksi anggota rekursif
+[LULUS] F7 isi rekap kategori x bulan
+[LULUS] F7 kategori terpopuler = Pemrograman
+[LULUS] F7 tahun tanpa peminjaman -> tidak ada terpopuler
+[LULUS] Berkas: simpan data berhasil
+[LULUS] Berkas: muat data identik dengan yang disimpan
+[LULUS] Berkas: berkas tidak ada tidak membuat crash
+[LULUS] Memori: semua array dibebaskan
+40 lulus, 0 gagal
