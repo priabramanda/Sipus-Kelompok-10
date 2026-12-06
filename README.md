@@ -1,10 +1,10 @@
 SiPus - Sistem Peminjaman Perpustakaan Mini
 Tugas Besar Pemrograman dan Struktur Data
 
-Kelompok : [10]
+Kelompok : [7]
 Anggota 1: [Komang Pria Bramanda Satria Montana] / [260530911046]
 Anggota 2: [Thaddeus Marvell Harsono] / [260530911108]
-Repositori: [https://github.com/priabramanda/Sipus-Kelompok-10.git]
+Repositori: [https://github.com/priabramanda/Sipus-Kelompok-7.git]
 
 KOMPILASI (C++17, GCC/MinGW, tanpa warning dengan -Wall)
   Program utama : g++ -std=c++17 -Wall main.cpp buku.cpp anggota.cpp transaksi.cpp laporan.cpp berkas.cpp util.cpp tampilan.cpp -o sipus
